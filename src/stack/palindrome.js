@@ -5,6 +5,6 @@ function palindrome(str){
         reverse += str[i];
     }
 
-    return str === reverse
+    return str.replaceAll(' ', '').toLowerCase() === reverse.replaceAll(' ', '').toLowerCase()
 
 }
